@@ -61,7 +61,7 @@ Kaip skaičiuojamas laikas, žr. [[Laiko skaičiavimas]].
 
 ## 5. Temperatūra
 
-Įveskite temperatūrą ir paspauskite **ĮRAŠYTI**. Jei matavote anksčiau, pasirinkite **Įrašyti kitu laiku**. Grafiką galima rodyti 24 val., 3 d. ar 7 d. laikotarpiui, o spalvoti taškai apačioje žymi vaistų išgėrimo momentus.
+Įveskite temperatūrą ir paspauskite **ĮRAŠYTI**. Jei matavote anksčiau, pasirinkite **Įrašyti kitu laiku**. Grafiką galima rodyti 3 val., 6 val., 24 val., 3 d. ar 7 d. laikotarpiui, o spalvoti taškai apačioje žymi vaistų išgėrimo momentus.
 
 Grafiko fonas:
 - šviesiai žalsvas: žemiau 37,0 °C;
