@@ -8,6 +8,11 @@ Veikia „iPhone“ ir „Android“ telefonuose, nereikia paskyros. Visi duomen
 
 > **Svarbu.** Programėlė yra skaičiuoklė ir žurnalas, o ne medicininė priemonė. Ji nepakeičia gydytojo, vaistininko ar vaisto lapelio nurodymų.
 
+## Programėlės vaizdas
+
+<p align="center">
+  <img src="screenshots/app_mobile.jpg" width="300">
+</p>
 ## Turinys
 
 - [[Naudojimo instrukcija]] – kaip pradėti, nustatyti vaistus, žymėti dozes ir temperatūrą
