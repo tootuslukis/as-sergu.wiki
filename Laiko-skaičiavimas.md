@@ -29,4 +29,4 @@ Jei riba būtų didesnė (pvz., 4) arba nenustatyta, kortelė rodytų tik interv
 - Intervalas ir riba skaitomi iš **dabartinių nustatymų**, o ne iš to, kas galiojo duodant dozę. Pakeitus intervalą, laikas iškart perskaičiuojamas pagal visas dozes.
 - Slenkančios 24 val. skaičiuojamos nuo dabartinio momento, ne nuo 00:00.
 - Jei intervalas ir riba nenustatyti, programėlė nežino, kada galima duoti kitą dozę: mygtukas lieka mėlynas, o laukimo laiko nerodo.
-- Reikšmes nustatykite pagal vaisto lapelį ar gydytojo nurodymus.
+**- Reikšmes nustatykite pagal vaisto lapelį ar gydytojo nurodymus.**
