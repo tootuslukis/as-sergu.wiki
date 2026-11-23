@@ -10,7 +10,7 @@ Veikia „iPhone“ ir „Android“ telefonuose, nereikia paskyros. Visi duomen
 
 ## Programėlės vaizdas
 
-![alt](screenshots/app_mobile.jpg)
+![As Sergu](./screenshots/app_mobile.jpg)
 ## Turinys
 
 - [[Naudojimo instrukcija]] – kaip pradėti, nustatyti vaistus, žymėti dozes ir temperatūrą
