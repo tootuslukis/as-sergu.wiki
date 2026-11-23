@@ -10,9 +10,7 @@ Veikia „iPhone“ ir „Android“ telefonuose, nereikia paskyros. Visi duomen
 
 ## Programėlės vaizdas
 
-<p align="center">
-  <img src="screenshots/app_mobile.jpg" width="300">
-</p>
+![alt](screenshots/app_mobile.jpg)
 ## Turinys
 
 - [[Naudojimo instrukcija]] – kaip pradėti, nustatyti vaistus, žymėti dozes ir temperatūrą
